@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+
+# Keep database credentials out of GitHub
+src/main/resources/db.properties
